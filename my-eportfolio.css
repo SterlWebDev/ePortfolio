@@ -1,0 +1,545 @@
+@import url(https://db.onlinewebfonts.com/c/84ae358e627d67d90bd613fcedc20c10?family=Edwardian+Script+ITC);
+
+/* || Body Styles || */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    min-height: 100dvh; 
+    min-width: 100dvw;
+
+    display: flex;
+    flex-direction: column;
+    
+    /* css reset */
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box; 
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size: cover; 
+    background-color: white;
+}
+
+/* || Header Container Styles || */
+.header__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%; 
+    background-color: white;
+    padding: 0;   
+}
+
+.header__bar {
+    width: 100%; 
+    background-color: rgb(61, 135, 126);
+    padding: 0.5rem; 
+}
+
+.header-bar__text {
+    display: flex;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header-bar__text--active {
+    margin-left: 0.3rem;
+    margin-right: 0.3rem;
+    color: rgb(236, 194, 8);
+}
+
+.header__image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: white;
+    width: 100%; 
+    height: auto;
+}
+
+.header__image--active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: popFade 1s ease-in-out 300ms;
+    padding: auto;
+    margin-top: -1rem;
+    width: 15rem;
+    height: 15rem;  
+    margin-left: 6rem;
+}
+
+@keyframes popFade{
+  	from{
+    transform: translateY(-50px) scale(0.9);
+	opacity: 0;
+  	}
+
+  	to{
+    transform: translateY(0px) scale(1);
+	opacity: 1;
+  	}
+}
+
+.header__heading {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    font-size: 1.7rem;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* header-heading modifier */
+.header__heading--shake { 
+    color: rgb(236, 194, 8);
+    margin-top: -1.2rem;
+    margin-left: 0.5rem;
+    display: inline-block; 
+    animation: slight-shake 0.5s ease-in-out infinite;
+    font-family: "Edwardian Script ITC";
+    font-size: 3rem;
+}
+
+@keyframes slight-shake {
+    0%, 100% {transform: translateX(0);}
+    25% {transform: translateX(-2px);}
+    75% {transform: translateX(2px);}
+}
+
+.header__text{
+    text-align: center;
+    color: black;
+    margin-top: -2rem;
+    margin-bottom: 2.5rem;
+    margin-left:  2.5rem;
+    margin-right: 3.7rem;
+    font-size: 0.9rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* button styles */
+.header__buttons {
+    display: flex;
+    gap: 1rem ;
+    margin-top: -0.8rem;
+    margin-bottom: 2rem;
+}
+
+.button-header { 
+    font-weight: bold;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: background-color transform 0.3s ease;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 3rem;
+    box-shadow: 0 4px 4px rgba(13, 13, 13, 0.888);
+}
+.button--create-website {
+    background-color: rgb(215, 246, 250);
+}
+
+.button--create-website:hover {
+    background-color: rgb(61, 135, 126);
+    color: white;
+}
+
+.button--hire-me {
+    background-color: rgb(215, 246, 250);
+    padding: 0.6rem 2.7rem;
+}
+
+.button--hire-me:hover {
+    background-color: rgb(61, 135, 126);
+    color: white;
+}
+
+/* || Main Container Styles || */
+.main__container {
+    flex-grow: 1; 
+    flex-shrink: 0;
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap:3rem;
+    padding: 40px 40px;
+    background-color: #ede8de;
+    width: 100%;
+}
+
+.main-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(13, 13, 13, 0.888);
+    overflow: hidden; 
+    width: 300px; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.main-card__image {
+    width: 1.8rem;
+    height: 1.8rem; 
+    object-fit: cover; 
+    display: block;
+    align-self: center;
+    margin-top: 1.5rem;
+}
+
+/* main-card modifiers */
+.main-card--html {
+    display: flex;
+    justify-content: center;
+    flex: 0 0 5.5rem; 
+}
+
+.main-card--css {
+    display: flex;
+    justify-content: center;
+    flex: 0 0 5.5rem;
+}
+
+.main-card--java {
+    display: flex;
+    justify-content: center;
+    flex: 0 0 5.5rem;
+   
+}
+
+.main-card--react {
+    display: flex;
+    justify-content: center;
+    flex: 0 0 5.5rem;
+}
+
+.main-card__content {
+    padding: 1rem;
+    text-align: center;
+}
+
+.main-card__name {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #333;
+    margin-top: -0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+/* navigation bar styles */
+.navbar {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(61, 135, 126);
+    width: 100%;   
+    padding: 1rem;
+}
+
+.navbar__list {
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 3rem;
+}
+
+.navbar__link {
+    text-align: center;
+    font-size: 1.1rem;  
+    display: block; 
+    text-decoration: none;
+    color: white;
+}
+
+.navbar__link--active { /* avoids layout shifts */
+    display: inline-block;
+    padding: 0.4rem;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.navbar__link--active:hover:active:focus{ 
+    display: inline-block; /* if animation triggers a container change, this ensures the container has enough space. */
+    padding: 0.4rem;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    background-color: rgb(135, 134, 132);
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.navbar__link--active::after {
+    content: "";
+    display: block;
+    width: 100%; 
+    height: 2px; /* thickness of underline animation */
+    bottom: 0; /* positions animation at the bottom of the link */
+    left: 0;
+    background-color: rgb(236, 194, 8); 
+    transform: scale(0); /* starts with a width of zero horizontally */
+    transition: transform 0.3s ease; 
+    transform-origin: center; /* animation expands from center */
+}
+
+.navbar__link--active:hover::after {
+    transform: scale(1); /* expands to full width */
+}
+
+/* || Footer Container Styles || */
+.footer__container { 
+    padding: 0.8rem 0.8rem;
+    background-color: rgb(7, 45, 71);
+    color: white;
+    width: 100%;
+}
+
+.footer__content { 
+    margin-top: 10px;
+    margin-bottom: -10px;
+}
+
+/* icons styling */
+.footer-icons { 
+    display: flex; 
+    list-style: none; 
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    gap: 0.7rem;
+}
+
+.footer-icons__item { 
+    margin-top: -1rem;
+}
+
+.footer-icons__link{ 
+    display: inline-flex; 
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%; 
+    position: relative; 
+    text-decoration: none;
+    background-color: white; 
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    color: black; 
+    transition: color 0.3s ease, transform 0.3s ease;
+    transform: translateY(-5px);
+}
+
+.footer-icons__social-fb,.footer-icons__social-in,.footer-icons__social-git {
+    width: 0.9rem;
+    height: 0.9rem;
+}
+
+/* social icons hover effects */
+.footer-icons__social-fb:hover{
+    background-color: #1877f2;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-icons__social-in:hover{
+    background-color: #e4405f;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-icons__social-git:hover{
+    background-color: rgb(3, 3, 64);
+    color: white;
+    cursor: pointer;
+}
+
+.footer-icons__link--facebook:hover {
+    background-color: #1877f2;
+}
+
+.footer-icons__link--instagram:hover {
+    background-color: #e4405f;
+}
+
+.footer-icons__link--github:hover {
+    background-color: rgb(3, 3, 64);
+}
+
+/* tooltip styles*/ 
+.footer-icons__tooltip-fb, .footer-icons__tooltip-in, .footer-icons__tooltip-git{
+    font-size: 0.7rem;
+    visibility: hidden;
+    color: white;
+    text-align: center;
+    border-radius: 4px;
+    padding: 0.1rem 0.2rem;
+    position: absolute;
+    z-index: 1;
+    bottom: 140%; 
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+.footer-icons__tooltip-fb { 
+    background-color: #1877f2;
+}
+
+.footer-icons__tooltip-in { 
+    background-color: #e4405f;   
+}
+
+.footer-icons__tooltip-git { 
+    background-color: rgb(3, 3, 64);
+}
+
+.footer-icons__link:hover .footer-icons__tooltip-fb {
+    visibility: visible;
+    opacity: 1;
+}
+
+.footer-icons__link:hover .footer-icons__tooltip-in {
+    visibility: visible;
+    opacity: 1;
+}
+
+.footer-icons__link:hover .footer-icons__tooltip-git {
+    visibility: visible;
+    opacity: 1;
+}
+
+.footer__copyright { 
+    font-size: 0.7rem;
+    color: white;
+    white-space: nowrap;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+/* || Media Queries Styles || */
+@media screen and (min-width: 768px) {
+    .header-bar__text {
+        font-size: 1.5rem;
+    }
+
+    .header__image--active {
+        width: 25rem;
+        height: 25rem;
+        margin-left: 9rem;
+    }
+
+    .header__heading {
+        font-size: 3rem;
+    }
+
+    .header__heading--shake {
+        margin-top: -2rem;
+        font-size: 5rem;
+    }
+
+    .header__text {
+        font-size: 1.7rem;
+    }
+
+    .header__buttons {
+        gap: 3rem;
+        margin-top: 0.5rem;
+        margin-bottom: 3.5rem;
+    }
+
+    .button-header {
+        padding: 0.9rem 1.2rem;
+        font-size: 1.2rem;
+    }
+
+    .button--hire-me {
+        background-color: rgb(215, 246, 250);
+        padding: 0.6rem 3.5rem;
+    }
+
+    .main-content {
+        padding: 70px 40px;
+        gap: 5rem;
+    }
+
+    .main-card__image {
+        width: 5rem;
+        height: 5rem; 
+    }
+
+    .main-card--html {
+        flex: 0 0 10rem; 
+    }
+
+    .main-card--css {
+        flex: 0 0 10rem;
+    }
+
+    .main-card--java {
+        flex: 0 0 10rem;
+    }
+
+    .main-card--react {
+        flex: 0 0 10rem;
+    }   
+    
+    .main-card__name {
+        font-size: 1.3rem;
+    }
+
+    .navbar {
+        padding: 1.2rem;
+    }
+
+    .navbar__link {
+        font-size: 1.7rem;
+    }
+
+    .footer-icons__item {
+        margin-top: -0.8rem;
+    }
+
+    .footer-icons__link {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .footer-icons__social-fb,.footer-icons__social-in,.footer-icons__social-git {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .footer-icons__tooltip-fb, .footer-icons__tooltip-in, .footer-icons__tooltip-git {
+        font-size: 0.9rem;
+        padding: 0.1rem 0.5rem;
+        bottom: 140%;
+    }
+
+    .footer__copyright {
+        font-size: 1rem;
+        margin-top: -1rem;
+        margin-bottom: 0.8rem;
+    }
+}
